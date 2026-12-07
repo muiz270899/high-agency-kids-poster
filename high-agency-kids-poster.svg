@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18in" height="24in" viewBox="0 0 1800 2400" role="img" aria-labelledby="title desc">
+<title id="title">Jadilah Penggerak — poster anak tentang berpikir jernih dan berani mencoba</title>
+<desc id="desc">Poster edukatif untuk anak: pikir jernih, ambil langkah kecil, bertanya dengan berani dan hormat, belajar dari kesalahan, serta minta bantuan saat perlu.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#FFF8E8"/><stop offset="1" stop-color="#F8EBD0"/></linearGradient>
+  <linearGradient id="sun" x2="1" y2="1"><stop stop-color="#FFCF5A"/><stop offset="1" stop-color="#FF9F43"/></linearGradient>
+  <pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.6" fill="#18394A" opacity=".11"/></pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="0" flood-color="#18394A" flood-opacity=".12"/></filter>
+  <style>
+    .ink{fill:#17394A}.muted{fill:#42616A}.orange{fill:#F06B43}.teal{fill:#2A9D8F}.yellow{fill:#F3BD42}
+    .heavy{font-family:'DejaVu Sans',Arial,sans-serif;font-weight:800}.body{font-family:'DejaVu Sans',Arial,sans-serif;font-weight:500}
+    .caps{letter-spacing:5px;font-family:'DejaVu Sans',Arial,sans-serif;font-weight:700}
+  </style>
+</defs>
+<!-- full bleed ground and quiet border -->
+<rect width="1800" height="2400" fill="url(#bg)"/><rect width="1800" height="2400" fill="url(#dots)" opacity=".46"/>
+<rect x="48" y="48" width="1704" height="2304" rx="46" fill="none" stroke="#17394A" stroke-width="5" opacity=".18"/>
+<!-- sunburst -->
+<circle cx="1470" cy="230" r="125" fill="url(#sun)"/>
+<g stroke="#F06B43" stroke-width="13" stroke-linecap="round" opacity=".8"><path d="M1470 54v-28M1470 434v-28M1294 230h-28M1674 230h-28M1345 105l-20-20M1615 375l-20-20M1595 105l20-20M1325 375l20-20"/></g>
+<text x="120" y="150" class="caps teal" font-size="29">PANDUAN KECIL UNTUK HARI BESAR</text>
+<text x="120" y="320" class="heavy ink" font-size="136">JADILAH</text>
+<text x="120" y="464" class="heavy orange" font-size="145">PENGGERAK!</text>
+<text x="126" y="540" class="body muted" font-size="39">Kamu boleh ikut membentuk hari esok—mulai dari langkah kecil hari ini.</text>
+<!-- central playful journey -->
+<rect x="104" y="602" width="1592" height="590" rx="42" fill="#D9EEE6" stroke="#17394A" stroke-width="5" filter="url(#shadow)"/>
+<!-- clouds -->
+<g fill="#FFF8E8"><path d="M250 766c0-29 24-52 53-52 12-46 78-51 97-9 37-17 78 10 75 49 28 4 43 20 43 44H250z"/><path d="M1215 695c0-24 20-44 44-44 10-39 66-44 83-8 31-14 66 9 64 42 24 3 37 17 37 37h-228z"/></g>
+<!-- winding hill/path -->
+<path d="M130 1108c155-152 288-181 412-131 153 62 224-103 390-135 151-29 275 86 446 44 121-30 213-92 318-80v386H130z" fill="#76C5A9" opacity=".82"/>
+<path d="M124 1123c215-191 333-179 471-111 150 74 261-110 426-138 153-26 262 80 416 38 126-34 199-76 293-90" fill="none" stroke="#FFF8E8" stroke-width="23" stroke-linecap="round" stroke-dasharray="2 0"/>
+<path d="M132 1123c213-190 330-176 465-108 151 75 260-109 425-137 151-25 260 79 414 37 127-35 199-77 294-90" fill="none" stroke="#F3BD42" stroke-width="12" stroke-linecap="round" stroke-dasharray="22 24"/>
+<!-- child explorer: head, body, backpack, legs -->
+<circle cx="860" cy="778" r="61" fill="#A96342" stroke="#17394A" stroke-width="8"/>
+<path d="M808 761q15-76 95-48l28 37q-39-21-71-5-30 15-52 16" fill="#17394A"/>
+<path d="M807 855q55-46 112 4l-14 163-105-11z" fill="#F06B43" stroke="#17394A" stroke-width="8" stroke-linejoin="round"/>
+<path d="M800 879l-58 100M913 878l62 60" fill="none" stroke="#A96342" stroke-width="23" stroke-linecap="round"/>
+<path d="M813 1000l-20 79M895 1004l40 72" fill="none" stroke="#17394A" stroke-width="25" stroke-linecap="round"/>
+<path d="M785 1081l-44 5M928 1077l38 12" stroke="#F3BD42" stroke-width="20" stroke-linecap="round"/>
+<rect x="914" y="872" width="47" height="74" rx="18" fill="#2A9D8F" stroke="#17394A" stroke-width="7" transform="rotate(-18 914 872)"/>
+<!-- little flag -->
+<path d="M1127 817v170" stroke="#17394A" stroke-width="9"/><path d="M1132 821l109 32-109 39z" fill="#F3BD42" stroke="#17394A" stroke-width="7" stroke-linejoin="round"/>
+<text x="1235" y="945" class="heavy ink" font-size="26" transform="rotate(-6 1235 945)">LANGKAH PERTAMA</text>
+<!-- little stars -->
+<g fill="#F06B43"><path d="M588 730l11 26 27 3-20 18 6 27-24-14-24 14 6-27-20-18 27-3z"/><path d="M1480 1020l9 20 21 3-16 14 4 21-18-11-19 11 5-21-16-14 21-3z"/></g>
+<!-- three action cards -->
+<g filter="url(#shadow)"><rect x="102" y="1240" width="500" height="430" rx="34" fill="#FFFDF6" stroke="#17394A" stroke-width="4"/><rect x="650" y="1240" width="500" height="430" rx="34" fill="#FFFDF6" stroke="#17394A" stroke-width="4"/><rect x="1198" y="1240" width="500" height="430" rx="34" fill="#FFFDF6" stroke="#17394A" stroke-width="4"/></g>
+<!-- card 1 icon magnifying eye -->
+<circle cx="350" cy="1375" r="66" fill="#D9EEE6"/><circle cx="338" cy="1365" r="29" fill="none" stroke="#17394A" stroke-width="12"/><path d="M359 1387l34 34" stroke="#17394A" stroke-width="13" stroke-linecap="round"/><path d="M325 1365q13-17 26 0-13 17-26 0" fill="#F06B43"/>
+<text x="145" y="1485" class="caps teal" font-size="23">1 · PIKIR JERNIH</text>
+<text x="145" y="1544" class="heavy ink" font-size="35">Berhenti. Lihat lagi.</text>
+<text x="145" y="1602" class="body muted" font-size="27">Apa yang kutahu? Apa yang</text><text x="145" y="1640" class="body muted" font-size="27">belum kutahu?</text>
+<!-- card 2 icon footsteps/arrow -->
+<circle cx="900" cy="1375" r="66" fill="#FFE8C9"/><path d="M867 1403c-16-14-11-40 5-48 15-7 25 5 22 21-3 19-15 35-27 27M915 1378c-16-14-11-40 5-48 15-7 25 5 22 21-3 19-15 35-27 27" fill="#F06B43" stroke="#17394A" stroke-width="6"/><path d="M875 1344l56 48" stroke="#17394A" stroke-width="7" stroke-linecap="round"/>
+<text x="695" y="1485" class="caps orange" font-size="23">2 · COBA LANGKAH KECIL</text>
+<text x="695" y="1544" class="heavy ink" font-size="35">Mulai dari yang bisa.</text>
+<text x="695" y="1602" class="body muted" font-size="27">Coba dengan aman. Kalau gagal,</text><text x="695" y="1640" class="body muted" font-size="27">belajar lalu coba cara lain.</text>
+<!-- card 3 icon speech -->
+<circle cx="1448" cy="1375" r="66" fill="#D9EEE6"/><path d="M1400 1348q0-18 20-18h55q20 0 20 18v35q0 18-20 18h-25l-22 20v-20q-28-2-28-20z" fill="#F3BD42" stroke="#17394A" stroke-width="7"/><circle cx="1431" cy="1367" r="5" fill="#17394A"/><circle cx="1450" cy="1367" r="5" fill="#17394A"/><circle cx="1469" cy="1367" r="5" fill="#17394A"/>
+<text x="1243" y="1485" class="caps teal" font-size="23">3 · TANYA DENGAN BERANI</text>
+<text x="1243" y="1544" class="heavy ink" font-size="35">Punya alasan? Sampaikan.</text>
+<text x="1243" y="1602" class="body muted" font-size="27">Boleh tidak setuju—tetap</text><text x="1243" y="1640" class="body muted" font-size="27">dengan hormat dan mau mendengar.</text>
+<!-- reminder banner -->
+<rect x="102" y="1730" width="1596" height="322" rx="36" fill="#17394A"/>
+<circle cx="257" cy="1890" r="91" fill="#F3BD42"/>
+<path d="M257 1822l16 47 50 2-39 28 15 48-42-29-42 29 15-48-39-28 50-2z" fill="#F06B43" stroke="#17394A" stroke-width="6" stroke-linejoin="round"/>
+<text x="394" y="1815" class="caps" fill="#8FE0C8" font-size="23">INGAT INI</text>
+<text x="394" y="1880" class="heavy" fill="#FFF8E8" font-size="43">Tidak ada satu cara “normal”.</text>
+<text x="394" y="1940" class="body" fill="#FFF8E8" font-size="31">Orang dewasa pun masih belajar. Mulai dari sekarang.</text>
+<text x="394" y="1996" class="body" fill="#F3BD42" font-size="27">Banyak masalah punya jalan—pecah jadi langkah kecil, atau minta bantuan.</text>
+<!-- trap escape footnotes -->
+<text x="112" y="2110" class="caps orange" font-size="23">KALAU TERJEBAK, COBA TANYA DIRI SENDIRI:</text>
+<text x="112" y="2162" class="body ink" font-size="28"><tspan font-weight="800">“Aku nggak bisa.”</tspan><tspan> → Langkah paling kecil apa yang bisa kucoba?</tspan></text>
+<text x="112" y="2210" class="body ink" font-size="28"><tspan font-weight="800">“Aku harus tunggu.”</tspan><tspan> → Apa yang boleh kulakukan dengan aman sekarang?</tspan></text>
+<text x="112" y="2258" class="body ink" font-size="28"><tspan font-weight="800">“Semua orang ikut.”</tspan><tspan> → Apa alasanku? Boleh bertanya pada orang tepercaya.</tspan></text>
+<path d="M112 2293h1576" stroke="#17394A" stroke-width="3" opacity=".3"/>
+<text x="112" y="2332" class="body muted" font-size="17">Terinspirasi oleh gagasan George Mack · <tspan font-weight="800">highagency.com</tspan> · Berani mencoba bukan berarti mengabaikan keselamatan.</text>
+<text x="1688" y="2332" text-anchor="end" class="caps teal" font-size="14">POIDH · BOUNTY #1583</text>
+</svg>
